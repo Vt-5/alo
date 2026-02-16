@@ -1,0 +1,10 @@
+Label
+CanvasLayer
+TextureRect
+CollisionShape2D
+AnimatedSprite2D
+Area2D
+Camera2D
+TileMapLayer
+StaticBody2D
+CharacterBody2D
